@@ -1,0 +1,9 @@
+hardware:
+a bolt 60-100MM LONG AND 8MM THICK
+2 6403 2RS bearing (17mm*2mm6*5mm)
+20 10mm*20mm*2mm neodymyium magnets
+super glue 
+16 2M4 screws
+
+software:
+ESC OR FOC
